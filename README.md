@@ -35,3 +35,6 @@ This application helps job seekers analyze their resumes, compare their skills w
 
 ## Author
 Pragathi
+
+## Live Demo
+[Click here to view AI Career Assistant](https://ai-career-assistant-hjpiwaq8kmsct28pkv45sd.streamlit.app/)
